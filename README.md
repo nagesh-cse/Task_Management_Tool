@@ -4,6 +4,9 @@ A modern, responsive Task Management Dashboard built with React, TypeScript, Tai
 
 ---
 
+## Vercel Link 
+https://task-management-tool-ten.vercel.app/
+
 ## Screenshots
 
 ### Light Mode
@@ -72,7 +75,7 @@ The app will be available at `http://localhost:5173`.
 
 ## Features
 
-### Core Requirements
+### Core Implementations
 - **Add Tasks** — Create tasks with title, description, priority (Low/Medium/High), and due date
 - **Edit Tasks** — Modify any task field via a modal editor
 - **Delete Tasks** — Remove tasks with a confirmation dialog
@@ -80,7 +83,7 @@ The app will be available at `http://localhost:5173`.
 - **Filter & Search** — Filter by status and priority; search by title or description
 - **Responsive Design** — Fully responsive across mobile, tablet, and desktop
 
-### Bonus Features
+### Bonus Implementations
 - **Card / List View Toggle** — Switch between grid card view and compact list view
 - **Dark / Light Mode** — Class-based dark mode with persistent preference
 - **Drag & Drop** — Reorder tasks via native HTML5 drag-and-drop API
